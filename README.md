@@ -4,7 +4,7 @@
 
 Учусь в МИЭМ НИУ ВШЭ на программе «Информационная безопасность». Пишу на Python и C++, работаю с текстовыми моделями и проверяю качество поиска на размеченных данных.
 
-## Избранные проекты
+## 🚀 Избранные проекты
 
 <table>
   <tr>
@@ -29,13 +29,13 @@
   </tr>
 </table>
 
-## Ещё два эксперимента
+## 🔎 Ещё два эксперимента
 
 - [Рекомендации мест](https://github.com/Vladislavvvv11111/ml-notebooks/blob/main/place-recommendations.ipynb) — собрал датасет из 90 мест Москвы и сравнил три варианта семантического поиска.
 - [Музыкальный ассистент](https://github.com/Vladislavvvv11111/ml-notebooks/blob/main/music-assistant-suggestions.ipynb) — на 12 диалогах сравнил подсказки Qwen2.5 с шаблонными и проверил влияние истории разговора.
 
 [Все ноутбуки и описание экспериментов](https://github.com/Vladislavvvv11111/ml-notebooks)
 
-## Стек
+## 🛠️ Стек
 
 `Python` `C++17` `SQL` `PyTorch` `Sentence Transformers` `Git`
