@@ -4,6 +4,11 @@
 
 Учусь в МИЭМ НИУ ВШЭ на программе «Информационная безопасность». Пишу на Python и C++, работаю с текстовыми моделями и проверяю качество поиска на размеченных данных.
 
+### 📬 Связаться со мной
+
+[![Telegram](https://img.shields.io/badge/Telegram-0078A8?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Jpjpppppfpfpfpf)
+[![Email](https://img.shields.io/badge/Email-475569?style=for-the-badge)](mailto:vdklekovkin@edu.hse.ru)
+
 ## 🚀 Избранные проекты
 
 <table>
